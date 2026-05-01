@@ -34,19 +34,7 @@ Proje dört temel aşamadan oluşmaktadır:
 
 4\. \*\*Game Theory:\*\* Banka ve saldırgan arasındaki etkileşim Stackelberg Dengesi (Equilibrium) ile optimize edilmiştir.
 
-
-
-\## 📈 Model Yorumlanabilirlik (XAI)
-
-Modelin kararlarını SHAP (SHapley Additive exPlanations) değerleri ile analiz ettik. Aşağıdaki görsel, modelin hangi özelliklere (Feature) daha fazla önem verdiğini göstermektedir:
-
-
-
-!\[SHAP Summary](./images/figure\_6\_1\_shap\_summary.png)
-
-
-
-\*Görsel: SHAP özet grafiği - Hibrit modelin karar mekanizması.\*
+Bu çalışmadaki kıymetli yönlendirmeleri için danışman hocam Prof. Dr. Ülkü YEŞİL'e teşekkürlerimi sunarım.
 
 
 
@@ -65,4 +53,4 @@ pip install -r requirements.txt
 jupyter notebook notebooks/son.ipynb
 
 
-Bu çalışmadaki kıymetli yönlendirmeleri için danışman hocam Prof. Dr. Ülkü YEŞİL'e teşekkürlerimi sunarım.
+
