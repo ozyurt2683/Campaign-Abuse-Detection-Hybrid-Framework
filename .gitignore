@@ -1,0 +1,7 @@
+# Veri dosyalarını engelle
+data/*.csv
+data/*.zip
+
+# Geçici dosyaları engelle
+.ipynb_checkpoints/
+__pycache__/
